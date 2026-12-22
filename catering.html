@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catering &amp; parties | Masala Lane, Siliguri (concept)</title>
+<meta name="description" content="Sample catering packages for weddings, pujas and office parties in Siliguri, with a live cost calculator. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFF8EE">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Masala Lane, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64">
+  <rect x="2" y="8" width="50" height="50" rx="16" fill="#D7263D"/>
+  <path d="M14 46 C 14 30, 40 30, 40 46 Z" fill="#FFF8EE"/>
+  <path d="M10 46 H44" stroke="#FFF8EE" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M20 26 c-3 -4 3 -6 0 -10 M27 24 c-3 -4 3 -6 0 -10 M34 26 c-3 -4 3 -6 0 -10" fill="none" stroke="#F5B700" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="62" y="38" font-family="'Bricolage Grotesque', 'Arial Rounded MT Bold', Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-1" textLength="178" lengthAdjust="spacingAndGlyphs" fill="currentColor">masala lane</text>
+  <text x="63" y="55" font-family="Figtree, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="3" textLength="150" lengthAdjust="spacingAndGlyphs" fill="#D7263D">SILIGURI · KITCHEN &amp; BAR</text>
+</svg>
+</a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="catering.html" aria-current="page">Catering</a><a href="reserve.html">Book a table</a></nav>
+    <div class="head-cta"><span class="open-pill"><i></i><span>Hours</span></span><a class="btn btn-sm" href="reserve.html">Book a table</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="blob" aria-hidden="true"></div><img class="head-ph" src="assets/img/paneer.webp" srcset="assets/img/paneer-800.webp 800w, assets/img/paneer.webp 1400w" sizes="320px" alt="" width="1400" height="1400"><div class="wrap"><span class="kicker">Catering &amp; parties</span><h1>Feed the<br><em>whole</em> family</h1>
+<p class="lead">Weddings, pujas, office lunches and birthdays, from 40 to 400 guests anywhere in Siliguri and Jalpaiguri. Pick a package and see the cost as you go.</p></div></section>
+<section class="sec" style="padding-top:20px"><div class="wrap"><form id="catering">
+  <h2 class="sr-only">Choose a package</h2><fieldset style="border:0;padding:0;margin:0"><legend class="sr-only">Package</legend><div class="packs"><label class="pack" data-rate="450" data-name="Everyday"><input type="radio" name="pack" value="everyday"><h3>Everyday</h3><div class="pp">₹450 <small>a plate</small></div><ul><li>One veg and one non-veg main</li><li>Dal, rice, rotis and salad</li><li>One sweet</li><li>Disposable plates, or bring your own</li></ul></label><label class="pack" data-rate="750" data-name="Celebration"><span class="badge">Most booked</span><input type="radio" name="pack" value="celebration" checked><h3>Celebration</h3><div class="pp">₹750 <small>a plate</small></div><ul><li>Welcome drink and two starters</li><li>Three mains and Kolkata biryani</li><li>Two desserts</li><li>Steel plates and serving staff</li></ul></label><label class="pack" data-rate="1150" data-name="Grand feast"><input type="radio" name="pack" value="grand"><h3>Grand feast</h3><div class="pp">₹1,150 <small>a plate</small></div><ul><li>Live momo counter</li><li>Four starters, four mains, biryani</li><li>Phuchka and three desserts</li><li>Staff, plates, décor for the buffet table</li></ul></label></div></fieldset>
+  <div class="calc">
+    <div class="card guests"><label for="guests">How many guests? <output id="g-out" for="guests">120</output></label>
+      <input type="range" id="guests" name="guests" min="40" max="400" step="10" value="120">
+      <p style="font:700 15px var(--sans);margin-bottom:12px">Add-ons</p><div class="addons"><label><input type="checkbox" data-rate="60"> Live phuchka counter <span>+ ₹60 a guest</span></label><label><input type="checkbox" data-rate="90"> Mishti dessert bar <span>+ ₹90 a guest</span></label><label><input type="checkbox" data-rate="40"> Chai and coffee station <span>+ ₹40 a guest</span></label></div></div>
+    <div class="bill" aria-live="polite"><h3>Your estimate</h3><dl>
+      <dt>Package</dt><dd id="b-pack">—</dd><dt>Food</dt><dd id="b-food">—</dd><dt>Add-ons</dt><dd id="b-add">—</dd><dt>GST (5%)</dt><dd id="b-gst">—</dd>
+      <dt class="tot" style="align-self:end">Total</dt><dd class="tot" id="b-tot">—</dd></dl><p class="per" id="b-per"></p>
+      <a class="btn btn-light" style="margin-top:14px" href="mailto:hello@masalalanesiliguri.com?subject=Catering%20enquiry">Ask for a tasting</a></div>
+  </div></form></div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-big">Hungry yet?<br><a href="reserve.html">Book a table →</a></p>
+    <div class="foot-grid">
+      <div><a class="logo" href="index.html" aria-label="Masala Lane"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64">
+  <rect x="2" y="8" width="50" height="50" rx="16" fill="#D7263D"/>
+  <path d="M14 46 C 14 30, 40 30, 40 46 Z" fill="#FFF8EE"/>
+  <path d="M10 46 H44" stroke="#FFF8EE" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M20 26 c-3 -4 3 -6 0 -10 M27 24 c-3 -4 3 -6 0 -10 M34 26 c-3 -4 3 -6 0 -10" fill="none" stroke="#F5B700" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="62" y="38" font-family="'Bricolage Grotesque', 'Arial Rounded MT Bold', Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-1" textLength="178" lengthAdjust="spacingAndGlyphs" fill="currentColor">masala lane</text>
+  <text x="63" y="55" font-family="Figtree, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="3" textLength="150" lengthAdjust="spacingAndGlyphs" fill="#D7263D">SILIGURI · KITCHEN &amp; BAR</text>
+</svg>
+</a>
+        <p>A loud little kitchen on Hill Cart Road. Momos, biryani and Bengali home food, cooked by people who grew up on all three.</p></div>
+      <div><p class="foot-h">Find us</p><ul><li>14 Hill Cart Road</li><li>Near Air View More</li><li>Siliguri 734001</li></ul></div>
+      <div><p class="foot-h">Hours</p><ul><li>Tuesday – Sunday</li><li>12 noon – 3:30 pm</li><li>7 pm – 11 pm</li><li>Closed Mondays</li></ul></div>
+      <div><p class="foot-h">Say hello</p><ul><li><a href="mailto:hello@masalalanesiliguri.com">hello@masalalanesiliguri.com</a></li><li>+91 98320 41756</li><li><a href="catering.html">Catering &amp; parties</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+    </div>
+    <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=masala-lane">Ember Codes</a>. Masala Lane is not a real business; the menu, prices, reviews and contact details are samples.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
