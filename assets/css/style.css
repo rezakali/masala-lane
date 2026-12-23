@@ -399,3 +399,6 @@ fieldset.step { border: 0; padding: 0; margin: 0 0 30px; min-width: 0; }
   .hero h1 .squig path { animation: none; stroke-dashoffset: 0; }
   .rv { opacity: 1; transform: none; transition: none; }
 }
+
+/* No sideways panning on phones (23 Dec 2026): clip, unlike hidden, keeps sticky headers working. */
+html { overflow-x: clip; }
